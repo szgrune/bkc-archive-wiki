@@ -1,0 +1,1665 @@
+[00:00:00] Thanks for joining us at the Burke
+[00:00:01] Client Center. BKC exists to make sense
+[00:00:03] of the digital environment and ensure
+[00:00:05] that it promotes human agency, dignity,
+[00:00:08] and genuine connection through applied
+[00:00:10] research programs, events, and other
+[00:00:12] faculty-driven work. Uh, quick note, BKC
+[00:00:15] also has two other events coming up. One
+[00:00:17] with Sher Turkl, Sean Kelly, and Bridget
+[00:00:19] Todd that will address AI and intimacy.
+[00:00:22] That is at 5:00 PM this evening. And we
+[00:00:24] have another hands-on event this
+[00:00:26] upcoming Monday which is entitled What
+[00:00:28] is a botlock? Introduction to legal
+[00:00:30] engineering with Asian swarms. That's
+[00:00:33] featuring Jim Cowi, Jack Kushman, and
+[00:00:35] Jenny Haggard. Um, if you haven't
+[00:00:37] already, please help yourself to some
+[00:00:39] lunch. We'll be starting the web. Well,
+[00:00:41] we've started the webinar. So, just a
+[00:00:43] warning that this is recorded. And if
+[00:00:45] you wouldn't mind, please silencing your
+[00:00:46] cell phones. That'd be appreciated. Um,
+[00:00:49] at the risk of preempting the upcoming
+[00:00:51] introductions, I wanted to note that one
+[00:00:52] of our esteemed speakers here um, is
+[00:00:54] here to discuss the ideas in his book
+[00:00:56] and not as a representative of
+[00:00:58] anthropic. Um, so to the extent that you
+[00:01:01] feel that his work may give him a
+[00:01:03] special scholarly insight into AI's
+[00:01:05] impact on democracy, you should feel
+[00:01:07] free to ask him to draw on it. But we
+[00:01:09] will ask you to bear in mind that the
+[00:01:10] employer employee contractual
+[00:01:11] relationship may limit what he can say
+[00:01:13] about entropy.
+[00:01:15] Um, with that said, I'll hand things
+[00:01:18] over to Caitlyn Dursker, a 2L at Harvard
+[00:01:20] Law School and a former classmate of
+[00:01:22] Miami. She's a member of the Journal of
+[00:01:24] Law and Technology and a student in the
+[00:01:26] cyber law clinic. And we will introduce
+[00:01:28] our speakers. Thank you.
+[00:01:31] Good afternoon everyone and thank you
+[00:01:32] for joining us at BKC for AI and
+[00:01:35] political freedom, a conversation with
+[00:01:37] Matt Bothanik and Shinaya Yurun. Matt
+[00:01:39] Bothanick is a member of Dethropics
+[00:01:41] technical staff where he leads research
+[00:01:43] on AI and the rule of law. He's a senior
+[00:01:46] fellow at Yale Law School and is the
+[00:01:48] author of AI and political freedom the
+[00:01:50] risk to democracy and how to respond.
+[00:01:52] Matt has previously led AI and
+[00:01:54] neuroscience research teams at Google
+[00:01:56] DeepMind Princeton University and the
+[00:01:58] University of Pennsylvania. Chinmaya
+[00:02:00] Arun is a research scholar and executive
+[00:02:02] director of the information society
+[00:02:05] project at Yale law school where she has
+[00:02:07] taught AI law and policy. Her
+[00:02:09] scholarship focuses on regulating social
+[00:02:11] media and AI treating major democ major
+[00:02:14] technology companies as transnational
+[00:02:16] actors that influence law and democracy.
+[00:02:19] Shimmay previously founded and directed
+[00:02:21] the center for communication governance
+[00:02:23] at national law university Delhi where
+[00:02:25] she was an assistant professor of law.
+[00:02:28] Following Matt and Shimai's
+[00:02:29] conversation, we'll open it up for
+[00:02:30] audience Q&A. Please join me in
+[00:02:32] welcoming Matt and Shamayi.
+[00:02:36] [applause]
+[00:02:40] Uh it's such a privilege to get to do
+[00:02:41] this. Um Matt and I were both at Yale
+[00:02:44] Law School while he was writing the
+[00:02:45] book. Uh and we're both mentored by Jack
+[00:02:48] Walin, my dissertation. Uh and the seed
+[00:02:50] of Matt's book,
+[00:02:51] please be liar.
+[00:02:52] So So I'm delighted to be here. Um I get
+[00:02:55] to start with a few questions which have
+[00:02:56] to do and then uh you all get to talk to
+[00:02:58] Matt. So Matt prompted you to write this
+[00:03:01] hook.
+[00:03:02] Uh well let me just quickly say thank
+[00:03:04] you for h having it here. Thank you so
+[00:03:07] much Shai for joining for this. Um
+[00:03:11] uh why so I decided uh um to spend some
+[00:03:17] time at Yale Law School uh in order to
+[00:03:21] think through some things that were
+[00:03:22] bugging me. uh that I wasn't finding uh
+[00:03:26] an opportunity to to dig into in my my
+[00:03:29] day job as an AI researcher. And those
+[00:03:31] those issues had to do with democracy.
+[00:03:33] They had to do with the rule of law.
+[00:03:34] They had to do with uh the kind of
+[00:03:36] constitutional foundations
+[00:03:38] um of democratic life. Um and so at law
+[00:03:43] school, I I I surveyed what was out
+[00:03:45] there about AI and democracy.
+[00:03:48] And there was this was in 2024 and there
+[00:03:50] actually was surprisingly little written
+[00:03:52] yet at that time. But what what did
+[00:03:54] exist sort of surprised me because
+[00:03:58] my my sense was that there were these
+[00:04:00] two stormfronts
+[00:04:02] converging.
+[00:04:04] uh one was the emergence of very
+[00:04:08] powerful AI systems and permeation into
+[00:04:11] our daily lock and the other was crisis
+[00:04:13] in democracy
+[00:04:15] uh not only in the US but world
+[00:04:18] worldwide and the conversations around
+[00:04:20] AI and democracy seemed to take account
+[00:04:23] of the former
+[00:04:25] you know set of conditions and not so
+[00:04:28] much the latter. So there was a lot of
+[00:04:30] talk about what deep thinks were going
+[00:04:32] to do to democracy.
+[00:04:34] um uh uh very widespread
+[00:04:38] um concerns about algorithmic bias that
+[00:04:40] might arise from AI and these are I'm
+[00:04:43] not dismissing the importance of those
+[00:04:44] issues at all but the the whole
+[00:04:47] conversation seemed to kind of take it
+[00:04:49] for granted that uh the government was
+[00:04:52] actually the the you know the mechanism
+[00:04:54] that was going to address these problems
+[00:04:56] that you know we just we just need a
+[00:04:57] government to address these problems and
+[00:04:59] everything might be okay. Um whereas I
+[00:05:02] was looking at from a very different
+[00:05:04] respect which was that you know I would
+[00:05:06] government seemed to me like a source of
+[00:05:08] danger. Government seemed to me like uh
+[00:05:10] you know a domain of risk. Um I did not
+[00:05:14] have confidence in democratic uh
+[00:05:16] institutions
+[00:05:17] um uh being [snorts] resilient uh to the
+[00:05:20] the buffeting that it seemed to me that
+[00:05:22] AI uh was about to was about to bring to
+[00:05:25] bear. So so the project in the book was
+[00:05:27] to try to bring those two perspectives
+[00:05:29] together. How do we think about the
+[00:05:31] impact of AI on democracy in a setting
+[00:05:34] where we acknowledge that democracy
+[00:05:35] itself is uh unstable or or we're
+[00:05:39] fraying in certain ways? Um and it's how
+[00:05:41] do we kind of uh update our what the
+[00:05:44] risk our understanding what the risks
+[00:05:45] are and how we might.
+[00:05:47] Thank you. Um I want to say that I
+[00:05:49] really enjoyed reading the book and it's
+[00:05:51] really richly researched. I'm assuming
+[00:05:53] that many of you haven't read it yet but
+[00:05:54] strongly recommend you should. But for
+[00:05:56] the people who haven't just helped them
+[00:05:58] get their bearings, could you maybe
+[00:06:00] share an anecdote or an example that
+[00:06:02] best illustrates the score that you just
+[00:06:04] described that democracy in general is
+[00:06:06] under threat and address it further?
+[00:06:10] Well, yeah. I mean, so
+[00:06:14] let me let me do this in two two ways.
+[00:06:16] So
+[00:06:19] one one very like simple idea that I'm
+[00:06:21] trying to spread around Silicon Valley.
+[00:06:23] I'm trying to kind of get a a viral meme
+[00:06:26] going around this is is that AI safety
+[00:06:31] depends on democracy. So um I'm an
+[00:06:36] anthropic where we talk all day about AI
+[00:06:39] safety and that's a very good thing. Um
+[00:06:42] but the conversation is largely about
+[00:06:44] things like uh cyber security um biorisk
+[00:06:49] uh loss of control and again those are
+[00:06:52] extremely serious extremely serious
+[00:06:54] topics that we need to be having this
+[00:06:56] conversation about. But we rarely get to
+[00:07:00] the conversation about what the
+[00:07:02] political environment might mean for how
+[00:07:03] AI is is used. So the the the the the
+[00:07:07] little parable I like to to use in order
+[00:07:09] to kind of get the intuitions going is
+[00:07:11] you imagine we solved all those
+[00:07:13] conventional ASAP problems. Imagine we
+[00:07:15] we could build an AI system that won't
+[00:07:18] evade human control, won't provide
+[00:07:20] informationational bioweapons, won't
+[00:07:22] stage cyber attacks. Um
+[00:07:25] great. So we have a safe AI system. But
+[00:07:27] now let's deploy it in two different
+[00:07:28] let's do the thought experiment like the
+[00:07:29] hypothetical, right? deploy it first in
+[00:07:32] a in a healthy democracy in you know
+[00:07:34] where we can count on constitutional
+[00:07:38] protections for civil liberties. We can
+[00:07:39] count on the rule of law, count on free
+[00:07:41] and fair alliance.
+[00:07:43] That scenario gives me an opportunity to
+[00:07:45] say I think AI can be an amazing boom.
+[00:07:47] Like I'm not I'm not globally against
+[00:07:50] AI. If I were I wouldn't be working in
+[00:07:51] anthropic. I think in a in a healthy
+[00:07:53] democracy AI could have myriad benefits.
+[00:07:56] It could advance science and medicine.
+[00:07:58] It could uh um uh um make uh ed
+[00:08:02] education more accessible and uh
+[00:08:04] adaptive. It could um uh bolster
+[00:08:07] economic productivity. It could even
+[00:08:10] make democracy better by allowing
+[00:08:12] citizens to gain information about what
+[00:08:14] they're voting on to communicate with
+[00:08:16] their elected officials and so forth. So
+[00:08:18] in that setting, I think AI could be a
+[00:08:19] great thing. But now just take that same
+[00:08:21] exact safe AI system and put it in an
+[00:08:23] authoritarian setting and you get, you
+[00:08:25] know, the opposite on every front. um
+[00:08:28] you know AI in that setting will
+[00:08:29] reliably be used for surveillance for
+[00:08:31] censorship for political oppression. Um
+[00:08:34] and as robotics becomes more performant,
+[00:08:37] you know, predictably you'll be used for
+[00:08:38] political violence in those settings. Um
+[00:08:42] and we don't have to imagine that. Of
+[00:08:43] course, it's already happening, right?
+[00:08:44] It's happening in China. It's happening
+[00:08:45] in Iran. It's happening in Venezuela.
+[00:08:47] It's happening in Saudi Arabia. So, um
+[00:08:50] so the message that I'm trying to spread
+[00:08:52] is a very simple one, which is that, you
+[00:08:53] know, if we care about AI safety, we
+[00:08:55] better take care of democracy. And that
+[00:08:56] that means worrying about the impact of
+[00:08:59] AI on democracy, but also just worrying
+[00:09:01] about the structure of democracies
+[00:09:02] themselves. So in the book I you know
+[00:09:05] one of the awkward things about the book
+[00:09:06] is it's supposed to be about AI but most
+[00:09:08] of the remedies that I recommend are
+[00:09:10] have almost nothing to do on the surface
+[00:09:12] with AI. They're things like in the US
+[00:09:14] let's fix the um the statutory framework
+[00:09:16] that we have around um declaring uh
+[00:09:19] states of emergency. Uh let's fix our
+[00:09:22] surveillance laws. Let's you know
+[00:09:25] reorganize the statutory uh and norm
+[00:09:28] based constraints around executive
+[00:09:29] power. like these are the things that I
+[00:09:31] think we need to do in order for AI to
+[00:09:32] be safe. So that's one side of the
+[00:09:35] answer. The other you asked for kind of
+[00:09:37] like a um like a an illustration. So So
+[00:09:40] let me let me try approach this from a
+[00:09:44] completely different angle. So one thing
+[00:09:46] that was a little awkward about writing
+[00:09:48] this book is it takes a long time for
+[00:09:49] books to make their way through this
+[00:09:50] publication pipe. And so if you write on
+[00:09:52] something topical, you know, you have
+[00:09:54] this anxiety that events are going to
+[00:09:56] overtake what you've written. Um and
+[00:09:59] there was one one case of this for my
+[00:10:01] book is I talk a lot about Victor Orbach
+[00:10:02] in the book as an example of you know
+[00:10:05] what authoritarianism looks like now
+[00:10:07] right um dem what democratic backsliding
+[00:10:10] looks like what um uh uh autocratic
+[00:10:13] legalism looks like what the liberal
+[00:10:16] democracy look and then you know before
+[00:10:18] the book came out lo and behold uh um
+[00:10:22] Hungary did the right thing and managed
+[00:10:23] to get rid of Horabon which was I'm not
+[00:10:26] complaining that was Lovely. That was a
+[00:10:28] lovely uh lovely turn of events. Um but
+[00:10:30] you know the day after people asked me
+[00:10:32] you know well you know you you you you
+[00:10:34] kept saying in your book that Victor
+[00:10:36] Orban is an illustration of how
+[00:10:37] dangerous this new form of author
+[00:10:39] authoritarianism is. But look, democracy
+[00:10:42] worked, you know. Uh, and and I thought
+[00:10:44] about that and what occurred to me was a
+[00:10:48] question which is
+[00:10:51] would would Hungary have been able to
+[00:10:55] rid itself of Victor Orban if there were
+[00:10:59] a Chinese style surveillance state in
+[00:11:01] place.
+[00:11:02] Wow.
+[00:11:02] In Hungary. And and it's not a complete
+[00:11:06] hypothetical because in fact Orvan was
+[00:11:07] trying to build that
+[00:11:09] with help from China.
+[00:11:11] Uh, and so, you know, I think that's
+[00:11:14] maybe a good way of of kind of bringing
+[00:11:16] into relief what the risks really are.
+[00:11:19] Um, in the book I talk about AI. The
+[00:11:22] story in the book is basically look, you
+[00:11:24] know, AI doesn't create any new
+[00:11:26] problems. It doesn't create any
+[00:11:27] vulnerabilities that democracy has never
+[00:11:29] had. It just it just makes the risks
+[00:11:32] more severe because it's going to put
+[00:11:34] more pressure on the on the
+[00:11:37] vulnerabilities that democracy has
+[00:11:38] always had. And it's also going to make
+[00:11:40] the consequences much more severe
+[00:11:42] because if once democracy falls, it's
+[00:11:45] going to be much harder to extricate.
+[00:11:47] It's going to be much harder to reverse
+[00:11:49] the process. I heard the term front
+[00:11:51] slide the other day. Uh it's going to be
+[00:11:53] much harder to front slide. Um so, so
+[00:11:56] that's kind of the high level um
+[00:11:58] perspective that book takes.
+[00:12:00] I mean, I'm sure you could hear the
+[00:12:02] audience agree [laughter] as you're
+[00:12:04] talking. Uh so I'm I I'm going to push
+[00:12:07] on a slightly different angle. Maybe
+[00:12:09] it's a little unfair because book
+[00:12:10] doesn't quite go there. But I think
+[00:12:12] what's interesting is it's not just a
+[00:12:13] it's not a technology versus a form of
+[00:12:15] government. It is very large very
+[00:12:18] powerful companies versus
+[00:12:21] uh versus democratic states illustrated
+[00:12:23] I think by the fact that our new fight
+[00:12:26] scandal is not about a spy spying on a
+[00:12:28] state but on a major company. Um and so
+[00:12:32] I'm I'm wondering how you see company
+[00:12:34] power as a threat. this many of these
+[00:12:37] harms the state surveillance the um the
+[00:12:40] power imbalance a lot of it uh could
+[00:12:43] also be said of the companies and so how
+[00:12:45] would you respond to that
+[00:12:46] um it's funny uh one thing that Jamai
+[00:12:50] and I have in common is that we interact
+[00:12:51] a lot with gap block at y law school and
+[00:12:53] and um gap is sort of uh my mentor in y
+[00:12:58] law school I was when I was starting to
+[00:13:00] work on the book so uh uh I wrote a
+[00:13:03] first draft And uh one of his one of his
+[00:13:07] few big questions was well you you know
+[00:13:09] where where are you going to talk about
+[00:13:10] blacks where are you going to talk about
+[00:13:12] the the court sector because I've been
+[00:13:13] obsessing about government and um and
+[00:13:17] there again I I there was
+[00:13:21] I realized that I hadn't written about
+[00:13:23] the corporate sector and about the labs
+[00:13:25] because and this is just me sort of
+[00:13:27] psychoanalyzing myself but because there
+[00:13:31] was already kind of a received wisdom
+[00:13:33] about what the role of the labs was
+[00:13:35] which was that they were an
+[00:13:37] unaccountable form of you know kind of
+[00:13:39] an unaccountable seat of power and AI
+[00:13:42] was going to allow the labs to over kind
+[00:13:44] of like um co-opt government functions
+[00:13:48] um and so like the labs were the bad
+[00:13:50] guys and we had to watch out for and um
+[00:13:54] you know I I mean I have to I have to
+[00:13:57] disclose that I was working at Google
+[00:13:58] Beatind at the time so I have no idea
+[00:14:00] how my psychology was impacted by that
+[00:14:03] um but Uh but there was something that
+[00:14:06] sounded too not wrong but too simple in
+[00:14:09] that in that account. And so
+[00:14:13] I I did my you know I I when Jack Falcon
+[00:14:16] gives you advice it's best to take it.
+[00:14:18] So I I I went off and tried to get my
+[00:14:20] own thoughts together um on this front
+[00:14:22] and and here's the conclusion that I
+[00:14:24] reached and this is
+[00:14:27] what ended up in the book. So
+[00:14:30] the first point is that
+[00:14:35] while it's important to acknowledge that
+[00:14:37] corporate power has often played a
+[00:14:39] malign role in democracies including the
+[00:14:42] US
+[00:14:44] um and I'm still uncomfortable with some
+[00:14:48] of those possibilities today. I don't
+[00:14:49] think I'm I don't think will be mad at
+[00:14:51] me if I say that it made me
+[00:14:52] uncomfortable that Elon Musk was running
+[00:14:54] around the White House. um
+[00:14:59] in an authoritarian setting the dynamic
+[00:15:02] is completely different. So if you are
+[00:15:05] in a setting where the government runs
+[00:15:09] in an authoritarian way even if calls
+[00:15:11] itself a democratic government it's not
+[00:15:13] the risk is not that that corporate
+[00:15:16] power is going to overwhelm government
+[00:15:17] power. the the risk is the opposite,
+[00:15:20] right? And so I actually spent a lot lot
+[00:15:22] of time reading about corporate power in
+[00:15:24] in Nazi Germany as you know in the
+[00:15:27] transition from Bimar uh the Bimar
+[00:15:29] Republic to to the Nazi regime and um
+[00:15:32] the the history that was written right
+[00:15:34] after World War II which was written
+[00:15:36] largely um by you know historians who
+[00:15:40] blamed Marxists was that
+[00:15:43] uh corporate power had been the the
+[00:15:45] puppet masters. they they were really
+[00:15:47] the power behind Hitler and they had
+[00:15:50] been kind of calling all the shots. But
+[00:15:52] more recent scholarship um and by the
+[00:15:54] way I recommend um Peter Hayes at at
+[00:15:57] Northwestern if you're interested in his
+[00:15:58] puppet shows very clearly that it was
+[00:16:00] completely the opposite situation. So if
+[00:16:02] you look at IG Farman which was one of
+[00:16:03] the biggest corporations in Germany at
+[00:16:05] the time they detested the Nazis. They
+[00:16:08] didn't want anything to do with the
+[00:16:09] Nazis. They wished the Nazis would go
+[00:16:10] away. They weren't as anti-Semitic. They
+[00:16:12] had Jews on their board. Um, and they
+[00:16:15] disapproved of almost every policy
+[00:16:16] decision that the Nazis were making, but
+[00:16:19] you know, they had a fiduciary duty to
+[00:16:21] their shareholders and you know what
+[00:16:22] were they going to do? Like you know,
+[00:16:24] poke Hitler in the eye. That was not
+[00:16:26] going to go well for them. And so they
+[00:16:28] kept their heads down and they played
+[00:16:30] along to get along and um and you know
+[00:16:33] before they knew it they were using
+[00:16:35] slave labor from the concentration camps
+[00:16:37] and it was not an outcome that anybody
+[00:16:39] in the company was really like aiming
+[00:16:40] at. And you know, it's always, you know,
+[00:16:43] it's always a bit of a risk to use an
+[00:16:44] example from Nazi Germany because it
+[00:16:46] always seems like a cartoonish um
+[00:16:48] extreme that, you know, has no relevance
+[00:16:50] to, you know, our current real world.
+[00:16:52] But, you know, without going into
+[00:16:54] detail, I think it's pretty clear from
+[00:16:56] recent examples that, um, governments
+[00:16:58] can push companies around if they want
+[00:17:00] to. So, uh, in in Hungary, for example,
+[00:17:03] the pattern was ubiquitous, right? Orban
+[00:17:07] had completely um brought a corporate um
+[00:17:11] power under under his control. And so
+[00:17:14] the point here is not to say, oh well,
+[00:17:16] you know, poor corporations, you know,
+[00:17:19] they're they're they have no defense
+[00:17:20] against you and they're but the point is
+[00:17:23] to the point is that if you're in a
+[00:17:26] setting where government where those in
+[00:17:29] government pull to government power are
+[00:17:31] willing to take that approach to
+[00:17:33] corporations, then what happens is they
+[00:17:36] gain access to corporations goodies,
+[00:17:39] which is one reason that authoritarians
+[00:17:41] often go after media organiz
+[00:17:42] organization surfs because that allows
+[00:17:44] them to control news. And in what I'm
+[00:17:47] worried about in the AI setting is that
+[00:17:49] authoritarian leaders will co-opt AI
+[00:17:52] companies and then they'll be able to
+[00:17:54] control how AI is developed and
+[00:17:57] deployed. So, so the bottom line is what
+[00:18:00] I'm worried about is not it's not so
+[00:18:03] much that [snorts] So, the bottom line
+[00:18:05] is I'm not so worried about government
+[00:18:07] power on its own and I'm not so worried
+[00:18:09] about corporate power on its own. I'm
+[00:18:11] worried about the ways in which those
+[00:18:14] two things end up entangled with one
+[00:18:16] another. Um and and and you know we see
+[00:18:20] that in in China and we have to avoid it
+[00:18:22] here.
+[00:18:25] Never mind.
+[00:18:27] That sounds interesting. I I just check
+[00:18:28] the time to make sure we don't go over
+[00:18:30] anything. We have five or six minutes
+[00:18:32] left. So I'm going to ask you
+[00:18:33] what? Yeah.
+[00:18:34] I'm going to ask you the you you have a
+[00:18:36] very interesting solution in the book
+[00:18:38] about a technological democracy. And so
+[00:18:40] I think
+[00:18:41] might be nice to to maybe introduce that
+[00:18:43] idea to the audience. But sure, thank
+[00:18:45] you.
+[00:18:45] Yeah. So I mean the book is divided into
+[00:18:48] like a portion that addresses sort of
+[00:18:52] what I think we can expect to happen
+[00:18:53] over the coming say 20 years and then
+[00:18:55] another part of the book which is about
+[00:18:57] what I think we can expect further
+[00:18:59] further down. I mean it's
+[00:19:03] it's very dicey making predictions about
+[00:19:05] any of this stuff but I try to anchor on
+[00:19:06] things that I that I see as
+[00:19:10] almost inevitable. So one thing that I
+[00:19:13] personally see as almost inevitable is
+[00:19:15] that AI will have a profound impact on
+[00:19:18] labor. Um I personally see no reason why
+[00:19:22] we will not eventually end up in an
+[00:19:24] endof work scenario. That doesn't mean
+[00:19:25] it's going to happen next year to be a
+[00:19:28] hundred years from now, but I just the
+[00:19:30] nature of the technology um and the ge
+[00:19:32] kind of the geopolitics uh that it
+[00:19:34] creates seem to me to lead in that
+[00:19:38] direction inevitably. And you know
+[00:19:40] people talk a lot about what that
+[00:19:42] scenario will mean economically like how
+[00:19:44] do how do people have an income and so
+[00:19:45] forth but in the book I consider what
+[00:19:47] the political consequences of that might
+[00:19:49] be. And you know,
+[00:19:52] we all know that in in in in countries
+[00:19:55] where the government is not dependent on
+[00:19:58] the populace for its fiscal support
+[00:20:01] where the government is not dependent on
+[00:20:04] broad-based taxes on labor, democracy
+[00:20:07] often has a hard time taking group. So,
+[00:20:10] you know, prostates being the the the
+[00:20:12] classical example. And so this is where
+[00:20:16] in the book I kind of I go a little blue
+[00:20:18] sky and say like well maybe in a how are
+[00:20:20] we going to deal with that prop? This is
+[00:20:22] called the the political resource curse.
+[00:20:23] How are we going to deal with a
+[00:20:24] political resource purse when it hits us
+[00:20:26] because of the app? Um, and the the only
+[00:20:30] solution I can think of, which is
+[00:20:31] admittedly fairly radical, is to you
+[00:20:34] start from this observation that that
+[00:20:36] Darren Malu has um uh has talked about,
+[00:20:39] which is that an open society depends on
+[00:20:42] a balance of power between the state on
+[00:20:43] the one hand and society at large on the
+[00:20:47] other.
+[00:20:48] So we're talking about a scenario where
+[00:20:50] that imbalance will be very profoundly
+[00:20:53] disturbed. So one solution would be to
+[00:20:55] just dissolve the distinction so that
+[00:20:58] citizens in general are responsible for
+[00:21:01] running the government and you know this
+[00:21:04] has been done. So ancient Athens works
+[00:21:06] worked this way, right? It was a
+[00:21:08] citizen-run um polity. And um I think
+[00:21:12] there's reason to believe that we could
+[00:21:14] if we're careful and work incrementally,
+[00:21:15] we could get back to a setup like that
+[00:21:18] operating at scale. So some of you be
+[00:21:20] familiar with the deliberate democracy
+[00:21:21] movement, things like citizens
+[00:21:22] assemblies and deliberative polls. These
+[00:21:25] are these are methods that there's a lot
+[00:21:27] of evidence now work. they they are
+[00:21:29] effective ways of bringing ordinary
+[00:21:30] citizens together in order to address
+[00:21:33] you know issues of public concern and
+[00:21:34] under the right circumstances that feed
+[00:21:36] the results to policy makers. The
+[00:21:39] problem with them is that they're
+[00:21:40] expensive and it's only possible to do
+[00:21:42] them now at a fairly small scale. So you
+[00:21:44] bring together a hundred citizens to so
+[00:21:46] there's a natural question of democratic
+[00:21:49] legitimacy there. And so the idea is
+[00:21:51] what if we could use AI to scale these
+[00:21:53] these processes up. Could we use AI
+[00:21:56] imagine imagine a world in which none of
+[00:21:58] us have jobs and instead we use part of
+[00:22:02] the time that we've recouped to help you
+[00:22:04] know make decisions for our you know for
+[00:22:08] make collective decisions about our
+[00:22:10] public life. In that setting, say we,
+[00:22:12] you know, we there's a particular time
+[00:22:15] and date when we're supposed to go
+[00:22:16] online and we um we convene with a set
+[00:22:19] of say eight or nine other citizens to
+[00:22:22] discuss some topic that's been assigned
+[00:22:24] to us. AI provides us with the facts
+[00:22:27] that we need in order to think through
+[00:22:29] say we're deciding about where to put
+[00:22:31] wind farms. The AI system gives us the
+[00:22:33] information we need about the sighting,
+[00:22:35] about the engineering, and so forth in
+[00:22:36] terms we can understand. And then the AI
+[00:22:38] system moderates the conversation. it
+[00:22:41] would be very important for it to do so
+[00:22:42] in a way that doesn't introduce bias and
+[00:22:44] so forth. But that's true of human
+[00:22:45] moderators too. Um and then AI could um
+[00:22:49] and now imagine we have many many of
+[00:22:52] these calls going on in parallel and and
+[00:22:54] AI moderators kind of flitting from
+[00:22:56] meeting to meeting saying oh you know
+[00:22:58] you all are are talking about this topic
+[00:23:00] you know something that came up in
+[00:23:01] another meeting in Ohio is this you
+[00:23:04] might want to think about that. to kind
+[00:23:05] of stir the pot. Anyway, it's just a
+[00:23:07] it's just one scenario that we can
+[00:23:08] imagine building. Um, and there are
+[00:23:10] organizations working on this. The
+[00:23:11] change.org is working on digitally
+[00:23:13] supported uh public convening. Stanford
+[00:23:16] deliberative democracy lab is now
+[00:23:17] convening meetings that involve
+[00:23:19] thousands of people online um in a way
+[00:23:21] that preserves kind of the deliberative
+[00:23:23] content. So there's something there for
+[00:23:25] us to experiment with and I think we
+[00:23:26] should start now.
+[00:23:31] Okay. So you may apply which means that
+[00:23:33] I can ask you so I I haven't studied
+[00:23:35] deliberately deliberate of lang in the
+[00:23:38] detail in which you had so I am asking
+[00:23:39] out of curiosity not as a challenge. Uh
+[00:23:42] I find so for me it's interesting to
+[00:23:44] compare the Athenian democracy and some
+[00:23:46] of the European democracies I know you
+[00:23:48] reference Finland to large multi-racial
+[00:23:51] democracy. The US is fascinating to me
+[00:23:54] because I'm Indian and it's you know
+[00:23:55] it's also a very diverse country. How do
+[00:23:57] you think that deliberative polling and
+[00:23:59] this kind of citizen assembly model
+[00:24:01] translates to a democracy and rich
+[00:24:03] people are coming from wildly different
+[00:24:05] places? Yeah. with to with such uh
+[00:24:08] contextual disparities that I can't
+[00:24:10] imagine ROS even applying to the like
+[00:24:13] how would you imagine what it's like to
+[00:24:15] be in another person's position that you
+[00:24:17] the information
+[00:24:19] well um
+[00:24:21] the first thing to say is actually the
+[00:24:23] democracy was surprisingly diverse not
+[00:24:25] racially um and certainly not in terms
+[00:24:27] of gender but in terms of um
+[00:24:30] socioeconomic status so the assembly
+[00:24:33] uh had people in it who were landed
+[00:24:35] aristocrats hats. It had people in it
+[00:24:37] who were um uh you know trades their
+[00:24:41] trades people. It had uh farmers and
+[00:24:43] soldiers and they have very different
+[00:24:45] political interests. Um and so um it may
+[00:24:50] not have been as simple as it as it
+[00:24:52] might appear on the surface. Um
+[00:24:55] uh but obviously we have to grapple with
+[00:24:59] you know with um at least as much
+[00:25:03] diversity if not a whole lot more uh
+[00:25:06] now. And um so one case of good news is
+[00:25:09] that uh there's a lot of very careful
+[00:25:12] like um empirical work on deliberative
+[00:25:16] democracy methods and the evidence
+[00:25:18] suggests that in fact um they
+[00:25:23] they bring people together. So they the
+[00:25:25] it not in the sense that they
+[00:25:27] necessarily you know enforce consensus
+[00:25:29] not not in the sense that they that the
+[00:25:32] methods insist that everybody you know
+[00:25:34] end up you know singing kumbayan
+[00:25:36] agreeing on policy matters but um they
+[00:25:39] allow people to encounter one another uh
+[00:25:42] in a way that sort of empirically uh
+[00:25:45] seems to um encourage participants to
+[00:25:49] see each other as human beings
+[00:25:52] uh and um And uh and so you this is this
+[00:25:57] is just an empirical finding that that
+[00:25:58] is encouraging. It doesn't mean that you
+[00:26:00] know there will never be a citizens
+[00:26:02] assembly where people um resort to you
+[00:26:05] know partisan name calling. But there's
+[00:26:06] something about and this is one reason
+[00:26:08] by the way in the scenario that I
+[00:26:10] described for the distant future where
+[00:26:12] people are getting together um to
+[00:26:14] discuss things. They didn't say, "Oh,
+[00:26:16] we'll bring a thousand people together
+[00:26:17] in an auditorium." Because it's most
+[00:26:20] people doing this kind of delivery
+[00:26:21] democracy work agree that it's very
+[00:26:24] important for people to meet in small
+[00:26:25] groups
+[00:26:26] and to meet over a certain period of
+[00:26:28] time. So the people kind of get to know
+[00:26:30] one another like you know you you find
+[00:26:32] out that the the person across the table
+[00:26:33] from your audience who felt like has
+[00:26:35] three kids or is out of a job or you
+[00:26:38] know like you kind of get to understand
+[00:26:40] what their situation is. There's
+[00:26:41] actually there's a documentary um that
+[00:26:45] that I recently saw. I don't think it's
+[00:26:46] been released yet. Um so, but keep your
+[00:26:48] eyes open for documentaries uh about uh
+[00:26:52] I should have researched this before it
+[00:26:53] was spoke because I can't remember the
+[00:26:54] the name of the but in any event I saw a
+[00:26:57] documentary. uh and um it was about a
+[00:26:59] citizens assembly that occurred online
+[00:27:03] during uh during the co epidemic and
+[00:27:06] there was a very powerful moment in the
+[00:27:09] documentary when somebody it was on one
+[00:27:12] of these zoom calls right there was like
+[00:27:14] six people in the zoom call
+[00:27:17] and uh somebody in the call said you
+[00:27:19] know well I think this is all being
+[00:27:20] blown out of proportion you know these
+[00:27:22] mask mandates you know this is fascism
+[00:27:24] and you know I think the whole thing is
+[00:27:26] a hoax anyway and there was somebody
+[00:27:27] else on the call who said, "Well, you
+[00:27:30] know, I've already lost you four people
+[00:27:32] in my game, including my wife and my
+[00:27:35] dad, you know, like and and you know,
+[00:27:38] and what happened in the call was not
+[00:27:40] that the first person said, "You're
+[00:27:42] lying." Like that's not what happened.
+[00:27:43] What happened was the f person who spoke
+[00:27:45] first in the call said, "Wow, I have to
+[00:27:48] absorb that." You know, and then uh and
+[00:27:50] that changed their perspective on the
+[00:27:52] product. It didn't mean that those two
+[00:27:53] people ended up with exactly the same
+[00:27:55] attitude toward mask mandates, but they
+[00:27:57] were kind of put in a position where it
+[00:27:58] was um
+[00:28:01] where they were allowed to see each
+[00:28:03] other's humanity. And to some extent I
+[00:28:05] think what we need to
+[00:28:07] a lot of us find social media aggregate
+[00:28:11] and
+[00:28:13] my take on social media is that
+[00:28:16] it's a mechanism that puts us in you it
+[00:28:20] exposes us to a certain set of
+[00:28:21] incentives like when I go on X I want to
+[00:28:24] say name mean things and I'm not that's
+[00:28:26] not my personality but I'm there and I'm
+[00:28:28] like you know there's something about
+[00:28:30] the setting that brings it out in you.
+[00:28:32] um maybe not everybody but me is for
+[00:28:34] sure I have been and so I think what we
+[00:28:36] need to do is we need to see our
+[00:28:37] institutions we need to see the setting
+[00:28:39] the kind of the settings in which we're
+[00:28:40] coming together to discuss issues of
+[00:28:43] public concern as you know kind of
+[00:28:45] mechanisms that impose incentives on us
+[00:28:47] and that you know cause us to see each
+[00:28:50] other in in a certain way and that's the
+[00:28:52] kind of design that we have for do so
+[00:28:54] you know I often at anthropic I'll say
+[00:28:55] like let's stop talking about technical
+[00:28:57] design and let's talk about
+[00:28:58] sociotechnical design because it's often
+[00:29:00] the social issues that from the really
+[00:29:03] diff old ones. Yeah,
+[00:29:05] I think like that's a good note to throw
+[00:29:07] it um to the audience on.
+[00:29:10] Uh who's uh Jake is Jacob? Are you
+[00:29:13] choosing you again?
+[00:29:17] Hi. Um so thanks for the talk. I'm
+[00:29:21] excited to read the book. Um you talked
+[00:29:24] about reforming statutory frameworks for
+[00:29:27] states of emergency. I was thinking
+[00:29:29] about this recently because uh Goresh
+[00:29:32] Patel on the AI podcaster did an
+[00:29:34] interview recently with Paul Cristiano
+[00:29:37] um famous AIT researcher on the board of
+[00:29:40] OpenAI. Um Paul's, you know, very
+[00:29:42] concerned. You could see an intelligence
+[00:29:44] explosion and kick off even in the next
+[00:29:47] year and he paints this scenario where
+[00:29:50] you have an emerging loss of control
+[00:29:52] incident and the government um the Trump
+[00:29:56] administration needs to take really
+[00:29:58] drastic action um including maybe things
+[00:30:01] like you know taking the internet down,
+[00:30:03] imposing martial law, what have you. And
+[00:30:06] Paul's reaction to this is, you know,
+[00:30:09] someone worried about AI safety. Well,
+[00:30:11] this could be really bad because the
+[00:30:12] public might not understand why Trump is
+[00:30:14] doing this and kind of interpret it in
+[00:30:16] the wrong way.
+[00:30:17] And I hear that, but I also heard this
+[00:30:19] and I was like, wow, that does sound
+[00:30:20] quite scary. Um, you know, I don't know
+[00:30:23] if I want that to be happening during,
+[00:30:25] you know, an intelligence explosion. And
+[00:30:27] so, I guess my question for you is how
+[00:30:30] worried are you about this kind of
+[00:30:31] scenario and what do you think we can do
+[00:30:33] about it?
+[00:30:35] Yeah, I mean
+[00:30:38] writing about this topic is very
+[00:30:41] difficult because it's like a
+[00:30:44] [clears throat]
+[00:30:46] emergency powers are genuinely
+[00:30:49] necessary, right? I mean, if you like
+[00:30:51] your government does actually need the
+[00:30:54] ability to
+[00:30:56] uh to intervene um in emergency
+[00:31:00] situations. So, it's not it's not that
+[00:31:02] emergency powers are inherently bad. Um,
+[00:31:05] you have to worry about um overreach,
+[00:31:08] but you also have to worry about
+[00:31:09] underreach. And so, um, you know, there
+[00:31:12] are a number of really sort of
+[00:31:14] straightforward things that
+[00:31:17] that we could do that other countries
+[00:31:19] almost universally do um, but that the
+[00:31:23] US doesn't. for example like write down
+[00:31:26] definition of what a state of emergency
+[00:31:28] actually is which we don't have in our
+[00:31:30] legal code.
+[00:31:31] Um uh one I one structural um
+[00:31:36] decideratum which the the ancient Romans
+[00:31:41] figured out is that you don't want the
+[00:31:44] people who wield emergency power to be
+[00:31:46] the same people who can declare an
+[00:31:47] emergency. And that's also not true.
+[00:31:50] Yeah. you you want mechanisms that allow
+[00:31:54] emergency states of emergency to end and
+[00:31:57] we don't really have that in the US. Uh
+[00:32:00] in fact there are hundreds of states of
+[00:32:02] emergency going on right now all around
+[00:32:03] Europe. Um
+[00:32:06] uh and so like there are like fairly
+[00:32:08] straightforward
+[00:32:11] you know legislative fixes for this. we
+[00:32:13] just need the will to pass them and you
+[00:32:15] know like maybe we're arriving at a
+[00:32:17] moment where that will be possible like
+[00:32:18] you know the emergency law that we do
+[00:32:21] have largely arose after Watergate um
+[00:32:25] and so you know maybe we're maybe we're
+[00:32:27] coming up to a postwatergate like moment
+[00:32:29] that would be lea right um
+[00:32:32] uh
+[00:32:34] um when it comes to AI
+[00:32:39] the thing that the thing that worries me
+[00:32:41] and I I I I should say I don't see
+[00:32:43] myself as like an AI policy person. So
+[00:32:46] I'm I'm speaking as a non I guess as a
+[00:32:48] non-expert in this particular spot.
+[00:32:52] I it worries me that
+[00:32:55] it it feels like we're dealing with an
+[00:32:56] administration that is working in a very
+[00:32:58] ad hoc manner. Whereas the risks that
+[00:33:01] we're talking about are foreseeable.
+[00:33:03] They're not inevitable. Like it's not
+[00:33:05] inevitable that there's going to be a a
+[00:33:06] massive loss of control but like people
+[00:33:09] are talking about on the podcast. for
+[00:33:11] seal. So like in an ideal world, we
+[00:33:14] would have plans in place that are
+[00:33:15] publicly communicated. Should this
+[00:33:17] happen, here's what we will do. Uh and
+[00:33:20] and here's why it's lawful. Uh and you
+[00:33:23] know, here's why it's justified and
+[00:33:25] here's why you don't have to worry about
+[00:33:26] us abusing the powers that we will
+[00:33:28] exercise. I I just don't see that
+[00:33:30] conversation happening. I don't I mean,
+[00:33:32] it's not it's not about the Trump
+[00:33:33] administration. I don't hear it coming
+[00:33:34] from Congress. I just everything that's
+[00:33:37] happened in the AI space over the last
+[00:33:38] year seems to be like something happens
+[00:33:40] and then and then people figure out what
+[00:33:43] to do about it. And so um that's what
+[00:33:46] worries me. Uh and it's partially
+[00:33:47] because of the you I guess I didn't I
+[00:33:50] haven't listened to this particular uh
+[00:33:52] episode of broadcast yet, but you know
+[00:33:55] it's important to communicate with the
+[00:33:56] public about what you're dealing with,
+[00:33:57] right? Um I I I was very I really
+[00:34:01] noticed in reading the newspaper over
+[00:34:04] the last few days that the the the
+[00:34:07] disruption in the in the air traffic
+[00:34:08] control system and the these various
+[00:34:11] outages like PE there was immediately
+[00:34:14] gossip. or this AI AI is a massive cyber
+[00:34:16] attacks and like you know hey look the
+[00:34:19] administration is telling us it wasn't
+[00:34:20] that I yeah you I yeah you could it
+[00:34:23] could have been logically speaking but I
+[00:34:25] [clears throat] think we're all like
+[00:34:26] very much on like we're we're attuned to
+[00:34:29] that risk um and uh and that's good
+[00:34:32] because it means that the public is like
+[00:34:36] you know looking into the future and
+[00:34:37] seeing what might happen because of this
+[00:34:38] technology but I also worry that these
+[00:34:41] kinds of anxieties will one thing that
+[00:34:43] we actually didn't get get into but the
+[00:34:45] book talks a lot about is um populism,
+[00:34:48] right? The the the the risk that as
+[00:34:51] people become anxious about their
+[00:34:52] economic status and their socio and
+[00:34:55] their kind of social position, they
+[00:34:57] become vulnerable to to populist appeals
+[00:35:00] which can often trend in authoritarian
+[00:35:02] direction. And so, you know, this is
+[00:35:04] another area where anxiety might get the
+[00:35:06] best of us, right? Like the important
+[00:35:08] thing is that we plan ahead and we kind
+[00:35:10] of take an organized you know law-based
+[00:35:12] approach to these emergencies so that we
+[00:35:15] don't end up just you know freaking out
+[00:35:18] um because that's the setting in which
+[00:35:19] mistakes are going to be made. It may
+[00:35:21] may be hardware. That's my non
+[00:35:23] non-expert.
+[00:35:31] And again, I I I appreciate the
+[00:35:33] disclaimer from from the intro, but I
+[00:35:34] just want to make super clear if we're
+[00:35:36] going to get a talk like this that I am
+[00:35:38] in no way speaking philanthropic. This
+[00:35:40] is just my personal my personal
+[00:35:43] Hi. Uh thank you so much for being here.
+[00:35:46] I'm curious as to why you kind of
+[00:35:48] narrowed the scope of thinking about um
+[00:35:53] like the I guess the interaction between
+[00:35:55] corer and government power to only
+[00:35:57] authoritarian nations because it's a
+[00:36:00] political pacification, right?
+[00:36:02] Um and it's uh I think it might like
+[00:36:05] exclude the fact that democracies can
+[00:36:08] experience backsliding.
+[00:36:10] Yeah. Um, and so I'm curious as why you
+[00:36:12] kind of make that distinction and why
+[00:36:14] maybe there's uh or maybe you have other
+[00:36:18] um like do you think we should be kind
+[00:36:21] of thinking about how um corporate power
+[00:36:25] might kind of uh take advantage of the
+[00:36:28] fragmented reg regulatory landscape
+[00:36:30] within the US in particular like for
+[00:36:33] example we know that for like block
+[00:36:35] safety um federal agencies are not
+[00:36:39] allowed to kind of take a look at our
+[00:36:42] license plate recognition data. Local
+[00:36:45] police departments can and then they
+[00:36:47] provide that information to federal
+[00:36:50] powers then we have that sort of like
+[00:36:52] backsliding kind of phenomenon.
+[00:36:54] Yeah. Yeah. Yeah. Yeah. Well, um yeah.
+[00:36:58] So, first of all, when I said, you know,
+[00:37:00] when I talked about what happens with
+[00:37:01] corporate power in authoritarian
+[00:37:02] settings, I definitely did not mean to
+[00:37:04] imply that like it's only in like
+[00:37:07] categorical autocracies that, you know,
+[00:37:09] that these risks emerge. Um, you know,
+[00:37:13] even in even in, you know, nominal
+[00:37:15] democracies where where the leaders are
+[00:37:17] willing to kind of, you know, play hard
+[00:37:19] ball in certain ways, you get the same
+[00:37:22] dynamic, right? So, so um uh so thanks
+[00:37:27] for the opportunity to clarify that. And
+[00:37:30] you know what one of the things that's
+[00:37:31] really trickiest about the current
+[00:37:34] um kind of era of of democratic
+[00:37:37] backsliding is often the people who are
+[00:37:40] trying to undermine democracy pose as
+[00:37:42] defenders of democracy. Right? It's like
+[00:37:44] I'm, you know, if you read Victor
+[00:37:46] Orban's speeches, they were all about
+[00:37:47] I'm, you know, I'm upholding democracy
+[00:37:49] for the real Hungarians. You know, this
+[00:37:51] is this is the line. Nobody says I'm
+[00:37:53] here to destroy democracy. Join me. Like
+[00:37:55] that's just not the line, right? So um
+[00:37:59] so yeah, so things are are are that
+[00:38:01] makes it much trickier to deal with
+[00:38:02] these kinds of situations in terms of
+[00:38:05] you know
+[00:38:07] I mean in terms of the way that
+[00:38:09] corporate power can um can operate in
+[00:38:12] ways that are not in the public interest
+[00:38:14] even in healthy democracies.
+[00:38:17] Um I mean there are a lot of there are a
+[00:38:20] lot there's a lot of harm that corporate
+[00:38:21] power can do that doesn't really have to
+[00:38:23] do with like harming democratic
+[00:38:24] institutions and my book's about that
+[00:38:26] right so this is just a different topic
+[00:38:28] you know if you want to talk about like
+[00:38:30] corporations like polluting with
+[00:38:32] impunity like that's a conversation
+[00:38:34] that's just not what my book is about um
+[00:38:38] uh when it comes to the
+[00:38:41] when it comes to the impact on democracy
+[00:38:44] the
+[00:38:47] one well one thing I do worry about is
+[00:38:51] consolidation.
+[00:38:52] So
+[00:38:54] my mother said something to me a couple
+[00:38:56] months ago that I that made me feel
+[00:38:58] really good. She said she said I
+[00:39:00] switched from I switched from this AI
+[00:39:02] system to that I can't remember from
+[00:39:04] Gemini to some other and and she's I
+[00:39:06] didn't like that I didn't like the way
+[00:39:07] the other one was talking to me. It was
+[00:39:09] she said it was kissing my ass. That's
+[00:39:10] what you said and I was like this is
+[00:39:12] amazing. This is great. This is I mean
+[00:39:15] this has nothing to do with government
+[00:39:16] regulation. This is market forces. This
+[00:39:17] is like that's another like way for
+[00:39:19] people to make their opinions no like
+[00:39:23] you know you don't you don't like the
+[00:39:25] political opinions you're hearing from
+[00:39:26] this chatbot. Don't talk to another one.
+[00:39:29] you know, we lose that if there's only
+[00:39:30] one chat block, right? And and you know,
+[00:39:34] to move, for example, as written about
+[00:39:36] this dynamic in these kinds of in in
+[00:39:39] technology industries that there's like
+[00:39:41] gradual consolidation over time. Um, and
+[00:39:44] that's very worrisome to me. Um,
+[00:39:48] uh, speaking more generally about, you
+[00:39:51] know, how how
+[00:39:53] corporations can take advantage of fra
+[00:39:55] fragmented regulation. I mean that seems
+[00:39:58] like a very important topic to discuss
+[00:40:00] but the answer seems to me to like
+[00:40:01] defragment the the regulation like um
+[00:40:05] what worries me more is that you know
+[00:40:06] we'll end up in a situation where some
+[00:40:09] AI company that's willing to do business
+[00:40:10] with an authoritarian leader you know
+[00:40:13] kind of forms an alliance and you know
+[00:40:16] the regulations are just kind of
+[00:40:17] hammered out in a you know smoky room
+[00:40:19] somewhere. That's the scenario that I
+[00:40:25] Thank you. Hi.
+[00:40:28] Here.
+[00:40:30] Here.
+[00:40:31] It's hard to localize the sound. Yeah.
+[00:40:34] Hi.
+[00:40:34] So, hi. Uh, please. I would like to know
+[00:40:37] if you uh use AI for writing,
+[00:40:40] how do you use it and how Vicki uh to
+[00:40:44] preserve our critical thinking?
+[00:40:47] Yeah.
+[00:40:47] Why did this to us?
+[00:40:49] Yeah. Oh, it's such an important issue.
+[00:40:51] Yeah. My son is um an undergrad and he's
+[00:40:55] a history major and he asked me he's
+[00:40:57] like, "Dad, when do you think it's okay
+[00:40:58] to use AI and when do you think it's not
+[00:40:59] okay to be there?" And I my answer to
+[00:41:02] him was like, "Don't ever use AI to
+[00:41:04] write for you because um
+[00:41:07] because at least for me personally, like
+[00:41:10] the writing that I've done in my life
+[00:41:12] has been very important in helping me to
+[00:41:15] learn how to think. I mean, that's just,
+[00:41:16] you know, that's not a new insight.
+[00:41:18] That's one that we're all talking about
+[00:41:19] now." So I I I strongly believe um I'll
+[00:41:23] say two other things though. So I do use
+[00:41:27] AI in my writing in the sense that um I
+[00:41:31] gain information from AI in an like it's
+[00:41:34] incredibly powerful. So I mean I'm sure
+[00:41:38] everybody's had this experience at this
+[00:41:39] point. You know you're like in the law
+[00:41:42] this comes up all the time. You're like
+[00:41:43] I've never heard of this statute or this
+[00:41:45] you know doctrine. like can you like
+[00:41:47] clog can you write me a two-page
+[00:41:49] document just just like just lay it out
+[00:41:50] there you know like it it's it's like
+[00:41:53] magic right like it's an oracle it can
+[00:41:55] teach you about anything uh and you know
+[00:41:57] problems with hallucinations and and and
+[00:41:59] inaccuracies are are you know dwindling
+[00:42:02] over time like I I very rarely find that
+[00:42:05] claude you know lies to me about you
+[00:42:07] know factual matters these things and
+[00:42:08] but so I've learned more per hour since
+[00:42:10] I started interacting with the most
+[00:42:12] recent generation of AI systems than I
+[00:42:15] ever did in my whole life. Um, so that's
+[00:42:17] really good for writing, right? It gives
+[00:42:18] you accuration that you can wear it with
+[00:42:22] and you can find out what other writers
+[00:42:23] have said, right? Um, the other thing I
+[00:42:27] use it for is to critique my writing.
+[00:42:30] So, um, I'll give you an example. So, I
+[00:42:33] in connection with the book, I wrote an
+[00:42:35] op-ed that was published in the
+[00:42:37] Guardian. And before I submitted it, I
+[00:42:39] gave it I I'm a proud father. I'll
+[00:42:42] mention my son again. I gave it to my
+[00:42:43] son and I said, "What? how's this
+[00:42:45] reading uh to you? Because I thought,
+[00:42:47] well, he's occupying a very different
+[00:42:49] position in life. I'll see what it
+[00:42:51] sounds like. And he said, Dad, you can't
+[00:42:53] publish this. And I said, why? He said,
+[00:42:55] [snorts] because I have friends I have
+[00:42:57] friends who are writer center, not crazy
+[00:43:00] radicals, but you know, writer center
+[00:43:01] people who will just stop reading in the
+[00:43:03] middle of your essay because you use
+[00:43:05] certain terms that for them are bas like
+[00:43:08] basically suggest that you're a
+[00:43:09] left-wing rad.
+[00:43:12] I'm not kidding. He said one of those
+[00:43:14] phrases is defend democracy.
+[00:43:17] And and it's not the concept defending
+[00:43:19] democracy. It's the it's that
+[00:43:21] it's that coinage, right? It's just that
+[00:43:23] those two words together to people his
+[00:43:25] age who lean right sound like, "Oh, this
+[00:43:28] is an AOC guy." You know, I'm I'm not
+[00:43:30] listen. And and so so the reason I'm
+[00:43:32] telling you the story is I went to
+[00:43:33] Claude and I said, "I'm aware now that
+[00:43:36] some of the phrasing that I'm using is
+[00:43:38] kind of like left coded or right coded
+[00:43:39] in ways that I'm not aware of. can you
+[00:43:41] please point out where I should change
+[00:43:43] the wording so that I don't trip those
+[00:43:45] wires and clog was incredibly helpful in
+[00:43:48] that. Um, it's also very good proof
+[00:43:51] reads by the way, but no, I never Oh,
+[00:43:53] one other thing. I know we're out of
+[00:43:55] time, but this story is I I think will
+[00:43:56] be of interest to people. So, let me
+[00:43:57] quickly tell you people inside Anthropic
+[00:44:00] now there's a there's a cultural thing
+[00:44:02] happening where people get angry at you
+[00:44:04] if you send something to them that was
+[00:44:05] written by cloth.
+[00:44:07] So interesting.
+[00:44:08] They're like, "Don't send me claw stuff,
+[00:44:09] you know, like or or at least put a
+[00:44:11] disclaimer at the top saying this was
+[00:44:12] written by Claw, which I think is a very
+[00:44:14] interesting thing, especially to have be
+[00:44:16] happening at Anro. I don't know what it
+[00:44:17] means, but it's interesting.
+[00:44:20] Thank you.
+[00:44:24] Hi,
+[00:44:27] it's Rebecca McKinnon. I'm a fellow
+[00:44:28] here. Um, thank you for this. Uh I I
+[00:44:32] want to build on the the previous
+[00:44:34] question um uh we had uh that relates to
+[00:44:38] kind of the nature of governments and as
+[00:44:41] I understand and I really look forward
+[00:44:42] to actually reading your book. Um
+[00:44:46] but as I understand it the the antidote
+[00:44:48] to the abuse of power and to the
+[00:44:50] democratic backsliding is of course to
+[00:44:53] fix our law, fix our regulation and fix
+[00:44:58] democracy.
+[00:44:59] Um, I guess the challenge is we're never
+[00:45:03] going to have the platonic ideal of
+[00:45:05] democracy to bring us back to the
+[00:45:07] Greeks. We're all It's never going to
+[00:45:11] achieve
+[00:45:12] a total, you know, you're never going to
+[00:45:14] have the perfect legal system that
+[00:45:16] prevents all abuses of power and
+[00:45:18] protects everyone's rights, right? It's
+[00:45:21] always going to be imperfect, no matter
+[00:45:23] how good it is. And there's not a single
+[00:45:26] democracy on earth today or there's
+[00:45:28] never been one where somebody doesn't
+[00:45:30] feel with good proof that their human
+[00:45:33] rights are being abused by that
+[00:45:36] government no matter you know where it
+[00:45:38] sits on the freedom house you know
+[00:45:40] ranking of of of freedom and democracy.
+[00:45:43] Right? So companies are working and
+[00:45:46] existing in that imperfect world
+[00:45:49] where any government
+[00:45:52] may be abusing its power in relation to
+[00:45:56] the company
+[00:45:58] uh at any point in time or the company
+[00:46:00] might do some things that have
+[00:46:02] unintended consequences
+[00:46:04] of constring or harming people's rights.
+[00:46:08] That is just the reality
+[00:46:09] for sure
+[00:46:10] that that that is this imperfect human
+[00:46:14] planet we are off.
+[00:46:16] Um so given that
+[00:46:19] um and and given that yes we must strive
+[00:46:22] to fix all the bad law and all the bad
+[00:46:25] political processes that use AI in good
+[00:46:28] ways. assuming that that is all true,
+[00:46:33] you know, and I'm not naming any
+[00:46:35] particular company, but y'all are in a
+[00:46:37] very, you know, y'all are here and now
+[00:46:41] dealing with an imperfect government set
+[00:46:43] of governments at different levels, not
+[00:46:45] just the US, but governments all over
+[00:46:47] the world. You're getting demands that
+[00:46:50] are not good. Um, you know, there's too
+[00:46:53] much faith and, you know, and I I hear
+[00:46:55] this from CEOs from several of the labs.
+[00:46:58] So, we just need democratic governments
+[00:47:00] to regulate us and we'll just comply
+[00:47:02] with the regulations and everything will
+[00:47:04] be good.
+[00:47:05] You know, that's [ __ ] right? I
+[00:47:07] mean, yes, we need regulation, but it's,
+[00:47:10] you know, as you pointed out, it's also
+[00:47:11] not um going to fix everything for the
+[00:47:15] reasons you you argue. Um, and which
+[00:47:18] brings us to kind of human rights
+[00:47:20] standards and and and I'm curious, um,
+[00:47:25] my impression is that you may not get
+[00:47:27] into kind of business and human rights
+[00:47:30] concepts so much in your book or the
+[00:47:33] importance of applying universal human
+[00:47:36] rights commitments and standards by the
+[00:47:40] business. So that inevitably whether
+[00:47:43] it's in you know the future per you know
+[00:47:46] the the perfect democra or nearperfect
+[00:47:48] democracy of the United States in the
+[00:47:50] future or in India or in Kenya or
+[00:47:54] wherever
+[00:47:55] you're applying some standards for how
+[00:47:58] you're going to deal with some responses
+[00:48:00] and how you're going to mitigate
+[00:48:03] inevitable harms and inevitable bad
+[00:48:06] choices between bad options and like
+[00:48:10] this bad outcome. versus that bad
+[00:48:12] outcome and how do I be most responsible
+[00:48:14] to my stakeholders and my users
+[00:48:17] um and and do everything I can to take
+[00:48:21] responsibility for what I have control
+[00:48:23] over and be honest with the people who
+[00:48:26] are using
+[00:48:27] right so the question is
+[00:48:30] um
+[00:48:32] you know you've you've worked in several
+[00:48:35] of these companies
+[00:48:37] um
+[00:48:39] is and and the platforms, you know, some
+[00:48:43] of the other tech companies, the
+[00:48:44] platforms have actually done some work
+[00:48:46] in this area. Does human rights come up
+[00:48:49] at all?
+[00:48:50] Um, are people thinking about these
+[00:48:54] kinds of questions? Uh, are people aware
+[00:48:57] of work that's been done in the business
+[00:48:59] and human rights field that can help
+[00:49:03] these companies um navigate these these
+[00:49:07] tough imperfections? or is this
+[00:49:09] something that the companies are largely
+[00:49:12] just
+[00:49:13] have never encountered? I'm curious.
+[00:49:18] I I transitioned from academia to the
+[00:49:21] corporate world
+[00:49:24] uh 11 years ago and and for mo most of
+[00:49:27] that time actually I was working at
+[00:49:28] DeepMind in its early days which was
+[00:49:30] kind of a research lab. So I didn't I
+[00:49:31] didn't really feel the the culprit um
+[00:49:35] environment until more recently. One
+[00:49:38] thing that really has struck me as a
+[00:49:39] kind I still kind of see myself as a
+[00:49:41] expat in that environment is how
+[00:49:43] different corporations are from one
+[00:49:45] another. Like they're they're very
+[00:49:47] different. Um and so it's kind of hard
+[00:49:49] to draw, you know, um uh broad uh
+[00:49:54] generalizations.
+[00:49:56] The companies that I have worked at,
+[00:49:57] which include Google and Anthropic, are
+[00:50:01] vividly aware of these issues. um at
+[00:50:04] least the parts of the company that I've
+[00:50:05] sat at um you know to the point of us
+[00:50:08] discussing like what the UN's
+[00:50:10] categorization of area like areas their
+[00:50:13] key areas for for human rights uh work
+[00:50:17] uh you know I work in a unit at
+[00:50:18] anthropic which is called the the
+[00:50:21] institute which is like specifically
+[00:50:22] dedicated to studying societal impacts
+[00:50:24] of AI which you know include things that
+[00:50:26] are related to these issues like
+[00:50:28] economic impacts um on thinking about
+[00:50:32] you know political impacts
+[00:50:33] Um
+[00:50:35] so in that sense yes
+[00:50:37] on the other hand and you know and to
+[00:50:40] some extent you know if we want to hold
+[00:50:42] corporations accountable to those
+[00:50:44] standards then like that's a role for
+[00:50:45] government like you know let let's let's
+[00:50:48] get like governments and international
+[00:50:50] um law to like put some teeth into these
+[00:50:53] um that that's that's the ideal there
+[00:50:55] right the problem is that and this is
+[00:50:57] this is what I struggle with is that
+[00:51:01] corporations type of fiduciary duty to
+[00:51:03] their sheriff with us like that that's
+[00:51:06] literally like their legal obligation
+[00:51:10] and so it's just the way that we set up
+[00:51:13] I mean I I'm not I'm not anti-
+[00:51:14] capitalist I think capitalism works very
+[00:51:17] well in many ways um but there's a
+[00:51:20] there's a problem and I've seen it um so
+[00:51:24] you know I I will share with you that um
+[00:51:28] when I was at Google I was doing work on
+[00:51:33] uh how we can use AI to support
+[00:51:35] deliberative democracy. And there was
+[00:51:37] like I don't think I'm talking out of
+[00:51:40] turn to tell you that there was some
+[00:51:41] discomfort with my using the word
+[00:51:42] democracy publicly.
+[00:51:45] Um
+[00:51:47] and you know like I struggle with that.
+[00:51:50] Why should it be problematic for me to
+[00:51:52] use the word democracy publicly? But you
+[00:51:55] know like the answer is pretty clear.
+[00:51:58] Um, and so and and the people that I was
+[00:52:00] interacting with were not
+[00:52:01] anti-democracy.
+[00:52:03] They were doing their job. And so I
+[00:52:06] think I think we need to we there I'm
+[00:52:10] sure there are bad actors out there, but
+[00:52:11] we also have to think about the
+[00:52:13] structure that we've created, right? Um,
+[00:52:15] and I don't know how to think that
+[00:52:17] through. One one thing that I one thing
+[00:52:19] that I have wrestled with lately is why
+[00:52:21] why are the AI companies such a focus of
+[00:52:23] public discussion when like we don't
+[00:52:26] have conversations like this about like
+[00:52:28] car companies. We don't have
+[00:52:30] conversations like this about like the
+[00:52:32] companies that make our washer and
+[00:52:34] dryer. It's not it's not it's not just
+[00:52:36] that they
+[00:52:36] they don't mediate speech.
+[00:52:38] That's the thing. And and and and I
+[00:52:41] would put it a different way.
+[00:52:44] What's different about the AI companies
+[00:52:45] and other companies that come under this
+[00:52:47] kind of scrutiny like the like the
+[00:52:48] social media platforms is that they're
+[00:52:50] they're taking actions that impact
+[00:52:52] society on a scale that we usually think
+[00:52:56] of as the domain of public policy. Yeah.
+[00:52:59] Right. And and you know that's not
+[00:53:01] really their fault. They just happen to
+[00:53:03] have been generic
+[00:53:06] and they find themselves in this
+[00:53:07] position. So, it's not like an
+[00:53:09] inherently like evil thing to have done,
+[00:53:11] but it's a situation that that we have
+[00:53:13] to deal with. And maybe, you know, I
+[00:53:14] think since we're probably coming up on
+[00:53:16] time, but here's what I would say. One
+[00:53:19] thing that bothers me in media coverage
+[00:53:20] about all of this is that the question
+[00:53:23] that seems to be posed implicitly or
+[00:53:25] explicitly is who should be controlling
+[00:53:27] things? Should it be the government or
+[00:53:29] should it be the labs?
+[00:53:32] Thank you. I'm like, what's the third?
+[00:53:34] Like, I thought this was a I thought
+[00:53:35] this was what about we the people? like
+[00:53:37] when does that happen? Right? Um and uh
+[00:53:40] you know I think there are a lot of
+[00:53:42] corners of American society where we've
+[00:53:44] lost confidence in the people's ability
+[00:53:47] to handle these issues. And you know if
+[00:53:50] there's one thing I'm trying
+[00:53:52] conversation I'm trying to get going in
+[00:53:53] my book is you know we don't have an
+[00:53:55] option. We have to get back to that.
+[00:53:58] We have to get back to that is our only
+[00:54:00] path. So the only safe path forward. So
+[00:54:03] you can you can ring your hands about
+[00:54:05] the difficulties and how broken it is
+[00:54:07] right now. So but let's revive
+[00:54:09] democratic values and get to work.
+[00:54:12] That's the name they are there.
+[00:54:15] Yeah. I'm still not the moderator. We
+[00:54:16] have time for
+[00:54:19] uh and so maybe a couple more and then I
+[00:54:21] have a follow-up question but I want you
+[00:54:23] to take the discussion where
+[00:54:25] yeah absolutely. So this one is coming
+[00:54:27] from our online audience. Um given that
+[00:54:30] there is already concentration of market
+[00:54:32] players when it comes to AI, how do you
+[00:54:34] think states are handling or should be
+[00:54:36] handling potential dependence which in
+[00:54:38] some ways curb their freedom to make
+[00:54:39] certain strategic or developmental
+[00:54:41] choices? One way is the whole
+[00:54:43] sovereignty narrative, but that comes
+[00:54:44] with its own set of problems. Um and
+[00:54:46] then thanks again for the discussion.
+[00:54:50] Yeah, I this feels to me like one I
+[00:54:52] should probably
+[00:54:54] I should probably
+[00:54:58] um
+[00:55:00] I'll I'll give I'll say a couple things,
+[00:55:01] but there's a certain side of this that
+[00:55:03] you know I wouldn't want to um speak out
+[00:55:06] of turn because Enthropic has its
+[00:55:08] position on some of these issues and I
+[00:55:09] don't I wouldn't want to let it go. Um
+[00:55:15] I've been thinking about separation of
+[00:55:17] powers. You know, coming back to the the
+[00:55:19] question of corporate power and I was
+[00:55:22] saying earlier, the thing that really
+[00:55:23] worries me is a future in which a
+[00:55:25] certain subset of corporations that
+[00:55:26] control this technology and a government
+[00:55:28] that doesn't have that doesn't really
+[00:55:30] believe in democracy like kind of come
+[00:55:31] together. And and by the way, I this is
+[00:55:33] not in a story about the United States.
+[00:55:34] I'm just talking about like you know
+[00:55:36] what what could happen anywhere, right?
+[00:55:38] Um
+[00:55:40] and so like what come what follows from
+[00:55:42] that is like we need some sort of
+[00:55:44] separation of powers doctrine about like
+[00:55:46] keeping government power separate from
+[00:55:48] corporate power that we also have to
+[00:55:49] worry about how to keep corporate power
+[00:55:51] accountable in its own right. But like
+[00:55:52] that kind of separation seems like sort
+[00:55:55] of important. I don't know how to killed
+[00:55:57] our institutions in a way that that that
+[00:55:59] maintains that kind of separation in the
+[00:56:02] setting that this question asker brings
+[00:56:03] up which is you know hey the government
+[00:56:05] is going to really need these tools in
+[00:56:08] order to do the things that we actually
+[00:56:10] want it to do. So the the my book has an
+[00:56:13] epilogue which is uh
+[00:56:17] which focuses on this book this other
+[00:56:18] book that was written by Alex Karp was
+[00:56:20] the palunteer um some of you may have
+[00:56:23] read it's called the the um uh the um
+[00:56:26] the uh the digital republic the I'm
+[00:56:29] blanking on the um the technological
+[00:56:31] repo and um I read this book with some
+[00:56:35] consternation
+[00:56:37] uh because the argument in the book is
+[00:56:39] that AI companies should get over
+[00:56:42] themselves and and get off their
+[00:56:44] highscores and start working with
+[00:56:45] government because there historically
+[00:56:47] there had been a lot of resistance to
+[00:56:48] working with the government. I saw it at
+[00:56:50] Google, you know, like you know, not so
+[00:56:52] much recently, but you know, there's a
+[00:56:55] history of this in Silicon Valley and um
+[00:56:58] Karp's argument is like look, the
+[00:56:59] government needs these tools. We like
+[00:57:01] the intelligence agencies need these
+[00:57:03] tools in order to keep us safe. The
+[00:57:04] military needs these tools in order to,
+[00:57:06] you know, in order to um and here's a
+[00:57:09] key key term in order to
+[00:57:13] assure that democracy wins. Like that's
+[00:57:16] the turf thing, right? We have to make
+[00:57:18] sure that democracy wins.
+[00:57:20] And it's all about this this
+[00:57:22] geostrategic set of considerations. You
+[00:57:24] know, we've got these rivals, these
+[00:57:25] autocratic rivals and democracy has.
+[00:57:27] Now, I will say and this is what I say
+[00:57:29] in the book. I agree. like I actually
+[00:57:33] agree that democracy should win. I think
+[00:57:36] that the geostrategic competition is
+[00:57:39] real. I think the government does need
+[00:57:41] these tools. Uh I think that AI should
+[00:57:43] be available to intelligence agencies.
+[00:57:45] Um, however, the one thing that Kart
+[00:57:48] never gets to in this whole, you know,
+[00:57:50] in this these hundreds of pages is that
+[00:57:54] at the same time that we're doing what
+[00:57:55] we need to do to asssure that democracy
+[00:57:57] wins on the world stage, we're also
+[00:58:00] making sure that our own countries
+[00:58:01] remain democracies.
+[00:58:02] Yeah. like he never gets to like he
+[00:58:05] never says well it could be tricky
+[00:58:07] because you know if we give this
+[00:58:08] technology to intelligence agencies you
+[00:58:10] know you remember Snowden you remember
+[00:58:12] the Smith report you remember like you
+[00:58:13] know you remember Joover like you know
+[00:58:16] these things don't always go well so
+[00:58:17] like there's just no like cognizance of
+[00:58:21] the you know of the other side of the of
+[00:58:24] the challenge and um that's something
+[00:58:26] that I hope we'll be talking a lot more
+[00:58:28] about. So, I'm sorry. I'm going to abuse
+[00:58:30] my moderator's privilege to ask the last
+[00:58:33] question um just because this, you know,
+[00:58:36] this is uh triggered so many interesting
+[00:58:37] questions for me. Oh, sorry.
+[00:58:41] Uh and so this is I mean it is
+[00:58:44] definitely an unfair question Matt
+[00:58:45] because I feel like your book was going
+[00:58:47] in one direction but but Jack Bulkin has
+[00:58:49] asked you this question in part because
+[00:58:50] my work is on corporate Imperial said
+[00:58:52] that so that's where it comes from and I
+[00:58:53] and Jack's Dr. students who were me
+[00:58:55] talking about it. And so to circle back,
+[00:58:58] right, I take your point that there is
+[00:58:59] this huge technological involvement and
+[00:59:02] that there are consequences for
+[00:59:03] democracy and parts of it are caused by
+[00:59:06] changes through the technology. But the
+[00:59:07] part that I kind of want to press you on
+[00:59:09] and I recognize it is not in your book.
+[00:59:12] I also want to recognize this room that
+[00:59:14] you're not speaking as an anthropic
+[00:59:16] person but as a smart person who cares
+[00:59:18] about democracy and and like who cares
+[00:59:20] about democracy about power imbalances
+[00:59:23] etc.
+[00:59:24] Part of this is concerns me is not so
+[00:59:28] much I mean there is a state coopation
+[00:59:30] of corporate power for sure but I think
+[00:59:32] that that's uh that is on the surface
+[00:59:34] and has dimmed for a while in part
+[00:59:36] because for secretarian states I'm
+[00:59:39] worried about corporate coopation not
+[00:59:42] just of state power and not in the
+[00:59:44] cartoonish way you know we don't need a
+[00:59:46] tech overlot stamping around white house
+[00:59:49] what I'm concerned about is corporate
+[00:59:50] power that is on one hand actually not
+[00:59:52] accountable to its share of all those
+[00:59:54] few share thing and this has come up in
+[00:59:57] the Nvidia context and that is uh on one
+[01:00:01] hand saying that states and democracies
+[01:00:03] need to solve the societal problems
+[01:00:05] caused by tech but is on the other hand
+[01:00:07] spending billions to not only lobby
+[01:00:10] policy in particular directions but also
+[01:00:14] push elections.
+[01:00:16] So I think that that's kind of the
+[01:00:18] uncomfortable question which is not like
+[01:00:20] it's not squarely within the the terrain
+[01:00:23] of your book and I'll be honest I didn't
+[01:00:25] ask during the discussion because I
+[01:00:26] hesitated but I was like you care about
+[01:00:28] these things and you've been in these
+[01:00:30] circles and I'm actually not asking you
+[01:00:32] as an anthropic person at all.
+[01:00:34] I'm asking you someone who cares about
+[01:00:36] voice is which is what I'm hearing from
+[01:00:38] you. Democracy is the form of
+[01:00:39] government. You care about people being
+[01:00:41] able to to influence what affects their
+[01:00:44] lives.
+[01:00:45] Yeah. I I mean I look my my my views on
+[01:00:48] that are are are fairly pedestrian uh
+[01:00:52] you know American citizen views. I I I
+[01:00:57] to me the whole idea of a democracy is
+[01:00:59] everybody has an equal opportunity to
+[01:01:00] participate politics like that's the
+[01:01:02] bottom line. Uh and so if if if if
+[01:01:05] economic resources uh you know disturb
+[01:01:08] that principle then there's a problem.
+[01:01:11] Like I I I see that I see that for sure.
+[01:01:13] Um I was um stunned that uh that I was
+[01:01:18] stunned by the the the recent election
+[01:01:20] outcomes in Texas uh which show that
+[01:01:23] like that this is not a deterministic uh
+[01:01:26] principle at all. Uh which is
+[01:01:28] heartening. Um uh but it bothers me just
+[01:01:31] like it bothers everybody else or
+[01:01:33] bothers bothers a lot of other people.
+[01:01:35] Um,
+[01:01:37] you know,
+[01:01:39] and and for me it comes back to this
+[01:01:41] discomfort with I I'm not I'm not anti-
+[01:01:45] capitalist. I I I think corpor honestly
+[01:01:47] I think corporations are the most
+[01:01:49] amazing
+[01:01:51] uh the most amazing device for getting
+[01:01:53] stuff done that's ever been created.
+[01:01:55] like I you know moving from academia
+[01:01:57] into the into into industry like the
+[01:02:01] ability of of these organizations to
+[01:02:03] just get stuff done is astonishing. Um
+[01:02:06] and you know if Saudi wants to get stuff
+[01:02:08] done we shouldn't ignore that that that
+[01:02:10] power. So it's not I I'm not here to to
+[01:02:12] to climb on a bandwagon and tell you
+[01:02:14] that corporations are inherently bad.
+[01:02:16] But I I I do definitely see
+[01:02:21] this sort of like unfinished business
+[01:02:23] that we have to decide what the role of
+[01:02:26] corporations is inside our democrac.
+[01:02:28] Uh and and and I'm not that that doesn't
+[01:02:31] mean we should abolish them. That that's
+[01:02:32] not what that's not where that goes.
+[01:02:33] It's you know these these are in a way
+[01:02:36] these are are these are precious
+[01:02:38] organizations like for the for look at
+[01:02:41] look at uh you know for for all of the
+[01:02:43] negative things you can say about the
+[01:02:44] drug industry. uh you know they've given
+[01:02:47] us drugs that work you know so like you
+[01:02:50] know again it's another case of like
+[01:02:52] let's let's look at all sides of an
+[01:02:53] issue and figure out how to deal with it
+[01:02:55] but you know h having offered all those
+[01:02:58] caveats I do struggle I do struggle
+[01:03:01] because there is a there is even for me
+[01:03:04] as someone who works at a a powerful
+[01:03:06] corporation that just went public today
+[01:03:08] um uh and one by the way that I think is
+[01:03:10] has its heart in very much the right
+[01:03:12] place and and also by the way is a PDC
+[01:03:14] so it it has a little bit of room to
+[01:03:15] move that that other corporations sorry
+[01:03:17] public benefit corporation. Oh yeah,
+[01:03:19] that's what people are. Um so with all
+[01:03:22] of those caveats aside, I do think we
+[01:03:24] have unfinished business uh in any
+[01:03:26] democracy that is also following a
+[01:03:28] capitalist model to figure out what the
+[01:03:30] like where these organizations sit
+[01:03:33] inside the democratic system. And I I
+[01:03:35] honestly don't have there are two things
+[01:03:36] that I came away from the book feeling
+[01:03:38] like I didn't have an answer to at all.
+[01:03:40] That's the first one. Although I think
+[01:03:42] raising the question is useful. And the
+[01:03:43] other is what do we do with the
+[01:03:45] prosecutorial power? How do you how do
+[01:03:48] you like how do you situate the DOJ uh
+[01:03:52] inside uh the executive branch or inside
+[01:03:54] our government in a way that like gets
+[01:03:56] all of the equities right that you're
+[01:03:58] very
+[01:04:00] well it sounds like you have another
+[01:04:02] book to write. [laughter]
+[01:04:04] But thank you for writing this one and
+[01:04:05] thank you for letting me discuss it.
+[01:04:07] Thank you lovely. Thanks for everybody
+[01:04:09] for showing up. [applause]
